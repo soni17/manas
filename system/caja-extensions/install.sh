@@ -4,4 +4,4 @@ sudo apt-get install -y \
   caja-open-terminal \
   caja-wallpaper \
   caja-rename \
-  caja-dropbox
+  rclone
